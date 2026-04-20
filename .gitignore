@@ -1,0 +1,25 @@
+cat > .gitignore << 'EOF'
+# Cache et logs PrestaShop
+prestashop/var/cache/*
+prestashop/var/logs/*
+prestashop/cache/*
+
+# Config sensible
+prestashop/app/config/parameters.php
+
+# Base de données
+*.sql
+mysql_data/
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Uploads
+prestashop/upload/*
+prestashop/img/tmp/*
+EOF
+prestashop/vendor/*
