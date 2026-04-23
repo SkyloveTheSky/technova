@@ -1,0 +1,20 @@
+{
+  "widgets": [
+    {
+      "id": "tn_faq",
+      "name": "TechNova FAQ",
+      "description": "Affiche les questions fréquentes avec catégories et recherche",
+      "category": "TechNova",
+      "icon": "icon-question",
+      "module": "technova_faq",
+      "hook": "displayTechnovaFaq",
+      "params": {
+        "title": {
+          "type": "text",
+          "label": "Titre",
+          "default": "FAQ"
+        }
+      }
+    }
+  ]
+}

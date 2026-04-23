@@ -1,0 +1,12 @@
+{
+  "widgets": {
+    "tn_faq": {
+      "label": "TechNova FAQ",
+      "description": "Questions fréquentes avec catégories et recherche",
+      "icon": "icon-question",
+      "group": "TechNova",
+      "module": "technova_faq",
+      "template": "faq.tpl"
+    }
+  }
+}
