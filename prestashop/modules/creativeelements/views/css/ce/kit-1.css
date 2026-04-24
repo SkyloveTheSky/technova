@@ -186,4 +186,132 @@
     padding: 16px;
   }
 
+}
+
+/* ========================================
+   RESPONSIVE TABLETTE - max-width: 1024px
+   ======================================== */
+@media (max-width: 1024px) {
+
+  /* === SECTION PRINCIPALE === */
+  .elementor-element-cbd3b2f > .elementor-container {
+    padding: 0 24px;
+  }
+  .elementor-element-cbd3b2f > .elementor-container > .elementor-row {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  /* Les deux colonnes prennent toute la largeur */
+  .elementor-element-b853ee6,
+  .elementor-element-71c335a {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* === SECTION COORDONNÉES (colonne gauche) === */
+  .elementor-element-a883a0a,
+  .elementor-element-52a52ac,
+  .elementor-element-135d7ec,
+  .elementor-element-657d421 {
+    padding: 12px 16px;
+  }
+  .elementor-element-a883a0a > .elementor-container > .elementor-row,
+  .elementor-element-52a52ac > .elementor-container > .elementor-row,
+  .elementor-element-135d7ec > .elementor-container > .elementor-row,
+  .elementor-element-657d421 > .elementor-container > .elementor-row {
+    align-items: center;
+    gap: 16px;
+  }
+
+  /* Colonnes icône */
+  .elementor-element-28b6da2,
+  .elementor-element-86b9ad2,
+  .elementor-element-e481798,
+  .elementor-element-dccb6e7 {
+    width: auto !important;
+    flex: 0 0 auto;
+  }
+
+  /* Colonnes texte */
+  .elementor-element-cfbd591,
+  .elementor-element-deeddd3,
+  .elementor-element-b9f3847,
+  .elementor-element-acfa097 {
+    flex: 1 1 auto;
+    width: auto !important;
+  }
+
+  /* === BLOC HORAIRES === */
+  .elementor-element-bebde86 {
+    padding: 12px 16px;
+  }
+  .elementor-element-bebde86 table {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+
+  /* === SECTION FORMULAIRE (colonne droite) === */
+  .elementor-element-aec6864 {
+    padding: 24px;
+  }
+
+  /* Champs du formulaire */
+  .elementor-element-fdd1f97 .elementor-form-fields-wrapper {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Sujet (20%) + Email (80%) → chacun 100% */
+  .elementor-element-fdd1f97 .elementor-col-20,
+  .elementor-element-fdd1f97 .elementor-col-80,
+  .elementor-element-fdd1f97 .elementor-col-100 {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Champs textuels */
+  .elementor-element-fdd1f97 .elementor-field-textual {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 0.95rem;
+    padding: 10px 12px;
+  }
+
+  /* Textarea */
+  .elementor-element-fdd1f97 textarea.elementor-field-textual {
+    min-height: 140px;
+    resize: vertical;
+  }
+}
+
+/* ========================================
+   AJUSTEMENTS TABLETTE PORTRAIT — max-width: 768px
+   ======================================== */
+@media (max-width: 768px) {
+
+  .elementor-element-cbd3b2f > .elementor-container {
+    padding: 0 16px;
+  }
+
+  /* Icônes légèrement réduites */
+  .elementor-element-28b6da2 .elementor-icon,
+  .elementor-element-86b9ad2 .elementor-icon,
+  .elementor-element-e481798 .elementor-icon,
+  .elementor-element-dccb6e7 .elementor-icon {
+    font-size: 1.2rem;
+  }
+
+  /* Texte coordonnées */
+  .elementor-element-cfbd591 .elementor-text-editor,
+  .elementor-element-deeddd3 .elementor-text-editor,
+  .elementor-element-b9f3847 .elementor-text-editor,
+  .elementor-element-acfa097 .elementor-text-editor {
+    font-size: 0.9rem;
+  }
+
+  /* Formulaire */
+  .elementor-element-aec6864 {
+    padding: 16px;
+  }
 }/* End custom CSS */
