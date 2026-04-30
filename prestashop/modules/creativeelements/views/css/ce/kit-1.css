@@ -314,4 +314,59 @@
   .elementor-element-aec6864 {
     padding: 16px;
   }
+}
+
+
+@media (max-width: 991px) {
+
+  /* --- Masquer le toggle accordéon --- */
+  .elementor-element-d8ed30c .title.hidden-md-up,
+  .elementor-element-86841e5 .title.hidden-md-up,
+  .elementor-element-8d7cc1b .title.hidden-md-up {
+    display: none !important;
+  }
+
+  /* --- Afficher le titre H3 --- */
+  .elementor-element-d8ed30c .h3.hidden-sm-down,
+  .elementor-element-86841e5 .h3.hidden-sm-down,
+  .elementor-element-8d7cc1b .h3.hidden-sm-down {
+    display: block !important;
+  }
+
+  /* --- Listes toujours ouvertes --- */
+  #footer_sub_menu_5,
+  #footer_sub_menu_8,
+  #footer_sub_menu_7 {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    visibility: visible !important;
+  }
+}
+
+@media (max-width: 991px) {
+
+  /* --- Masquer le toggle accordéon --- */
+  .elementor-element-19b5124 .title.hidden-md-up,
+  .elementor-element-7d0acef .title.hidden-md-up,
+  .elementor-element-957b122 .title.hidden-md-up {
+    display: none !important;
+  }
+
+  /* --- Afficher le titre H3 --- */
+  .elementor-element-19b5124 .h3.hidden-sm-down,
+  .elementor-element-7d0acef .h3.hidden-sm-down,
+  .elementor-element-957b122 .h3.hidden-sm-down {
+    display: block !important;
+  }
+
+  /* --- Listes toujours ouvertes --- */
+  #footer_sub_menu_5,
+  #footer_sub_menu_7,
+  #footer_sub_menu_8 {
+    display: block !important;
+    height: auto !important;
+    max-height: none !important;
+    visibility: visible !important;
+  }
 }/* End custom CSS */
