@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj": {}
+    "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj": {}
   },
   "projects": {
-    "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj": {
+    "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj": {
       "version": "1.24.0",
       "restore": {
-        "projectUniqueName": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj",
+        "projectUniqueName": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj",
         "projectName": "Svix",
-        "projectPath": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj",
+        "projectPath": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj",
         "packagesPath": "/home/skylove/.nuget/packages/",
-        "outputPath": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/obj/",
+        "outputPath": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/obj/",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "configFilePaths": [
@@ -88,7 +88,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.419/RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.420/RuntimeIdentifierGraph.json"
         },
         "netstandard2.0": {
           "targetAlias": "netstandard2.0",
@@ -127,7 +127,7 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.419/RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.420/RuntimeIdentifierGraph.json"
         }
       }
     }
