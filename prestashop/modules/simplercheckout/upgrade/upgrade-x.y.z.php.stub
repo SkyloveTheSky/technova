@@ -1,0 +1,12 @@
+<?php
+
+if (!defined('_PS_VERSION_')) {
+    exit;
+}
+
+// https://devdocs.prestashop-project.org/8/modules/creation/enabling-auto-update/
+function upgrade_module_x_y_z($module)
+{
+    // do your thing here
+    return true;
+}
