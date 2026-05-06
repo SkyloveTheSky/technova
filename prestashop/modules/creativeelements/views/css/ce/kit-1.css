@@ -370,6 +370,7 @@ body.ce-kit-1{font-family:"Poppins", sans-serif;font-size:16px;font-weight:400;b
     visibility: visible !important;
   }
 }
+<<<<<<< HEAD
 
 #blockcart-modal .product-image {
   display: block;
@@ -390,4 +391,77 @@ body.ce-kit-1{font-family:"Poppins", sans-serif;font-size:16px;font-weight:400;b
 
 #blockcart-modal .product-name {
   color: #0B63F6;
+=======
+/* =============================================
+   LAYERSLIDER — RESPONSIVE MOBILE & TABLETTE
+   ============================================= */
+
+/* TABLETTE — jusqu'à 1024px */
+@media (max-width: 1024px) {
+  #layerslider_1 {
+    height: 320px !important;
+    width: 100% !important;
+  }
+
+  #layerslider_1 h1.ls-layer {
+    font-size: 28px !important;
+    line-height: 1.3 !important;
+    width: 85% !important;
+  }
+
+  #layerslider_1 p.ls-layer {
+    font-size: 13px !important;
+    width: 85% !important;
+  }
+
+  #layerslider_1 span.ls-layer {
+    font-size: 13px !important;
+    padding: 5px 12px !important;
+  }
+}
+
+/* MOBILE — jusqu'à 768px */
+@media (max-width: 768px) {
+  #layerslider_1 {
+    height: 240px !important;
+  }
+
+  #layerslider_1 h1.ls-layer {
+    font-size: 20px !important;
+    line-height: 1.2 !important;
+    left: 12px !important;
+    width: 90% !important;
+  }
+
+  #layerslider_1 p.ls-layer {
+    display: none !important;
+  }
+
+  #layerslider_1 span.ls-layer {
+    font-size: 11px !important;
+    padding: 4px 10px !important;
+    left: 12px !important;
+  }
+
+  .ls-bottom-nav-wrapper {
+    bottom: 6px !important;
+  }
+}
+
+/* PETIT MOBILE — jusqu'à 480px */
+@media (max-width: 480px) {
+  #layerslider_1 {
+    height: 180px !important;
+  }
+
+  #layerslider_1 h1.ls-layer {
+    font-size: 15px !important;
+    top: 30px !important;
+  }
+
+  #layerslider_1 .ls-nav-prev,
+  #layerslider_1 .ls-nav-next {
+    display: none !important;
+  }
+>>>>>>> ac4441b120986730f07ad9055ef02a91f6bbcc16
 }/* End custom CSS */

@@ -6579,11 +6579,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix.Tests/Svix.Tests.csproj",
+      "projectUniqueName": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix.Tests/Svix.Tests.csproj",
       "projectName": "Svix.Tests",
-      "projectPath": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix.Tests/Svix.Tests.csproj",
+      "projectPath": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix.Tests/Svix.Tests.csproj",
       "packagesPath": "/home/skylove/.nuget/packages/",
-      "outputPath": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix.Tests/obj/",
+      "outputPath": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix.Tests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/skylove/.nuget/NuGet/NuGet.Config"
@@ -6598,8 +6598,8 @@
         "net5.0": {
           "targetAlias": "net5.0",
           "projectReferences": {
-            "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj": {
-              "projectPath": "/home/skylove/Documents/Technova/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj"
+            "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj": {
+              "projectPath": "/home/skylove/Documents/Technova/prestashop/modules/psshipping/vendor/svix/svix/csharp/Svix/Svix.csproj"
             }
           }
         }
@@ -6670,7 +6670,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.419/RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.420/RuntimeIdentifierGraph.json"
       }
     }
   }
