@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* ===== MODAL PANIER TECHNOVA ===== */
 
 #blockcart-modal .modal-content {
@@ -161,4 +162,169 @@
 
 #blockcart-modal .btn-primary:hover {
   background: #0847B8;
+=======
+/* ===== MODAL PANIER TECHNOVA ===== */
+
+#blockcart-modal .modal-content {
+  border-radius: 14px;
+  border: none;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+#blockcart-modal .modal-header {
+  background: #0B63F6;
+  padding: 16px 20px;
+  border-bottom: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#blockcart-modal .modal-title {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  flex: 1;
+}
+
+#blockcart-modal .close {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+#blockcart-modal .close:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+#blockcart-modal .close .material-icons,
+#blockcart-modal .close span {
+  color: white;
+  font-size: 16px;
+}
+
+#blockcart-modal .modal-body {
+  padding: 20px;
+}
+
+/* Image produit */
+#blockcart-modal .product-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #E5E7EB;
+}
+
+/* Infos produit */
+#blockcart-modal .product-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1A1D29;
+  margin-bottom: 6px;
+}
+
+#blockcart-modal .product-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0B63F6;
+  margin-bottom: 6px;
+}
+
+#blockcart-modal .product-quantity {
+  font-size: 12px;
+  color: #6B7280;
+  background: #F7F9FC;
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+/* Séparateur */
+#blockcart-modal .divide-right {
+  border-right: 1px solid #E5E7EB;
+}
+
+/* Récap panier */
+#blockcart-modal .cart-content p {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #6B7280;
+  margin-bottom: 8px;
+}
+
+#blockcart-modal .cart-content .value {
+  color: #1A1D29;
+  font-weight: 600;
+}
+
+#blockcart-modal .cart-content .shipping.value {
+  color: #10B981;
+}
+
+#blockcart-modal .product-total {
+  border-top: 1px solid #E5E7EB;
+  padding-top: 10px;
+  margin-top: 4px;
+}
+
+#blockcart-modal .product-total .label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1A1D29;
+}
+
+#blockcart-modal .product-total .value {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0B63F6;
+}
+
+/* Boutons */
+#blockcart-modal .cart-content-btn {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+#blockcart-modal .btn-secondary {
+  flex: 1;
+  background: #F7F9FC;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  color: #2D3139;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px;
+  transition: background 0.15s;
+}
+
+#blockcart-modal .btn-secondary:hover {
+  background: #E5E7EB;
+}
+
+#blockcart-modal .btn-primary {
+  flex: 1;
+  background: #0B63F6;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 13px;
+  
+  font-weight: 600;
+  padding: 10px;
+  transition: background 0.15s;
+}
+
+#blockcart-modal .btn-primary:hover {
+  background: #0847B8;
+>>>>>>> 493ba5164f78e7ab2fa4f238ec71cf26e6be2f58
 }

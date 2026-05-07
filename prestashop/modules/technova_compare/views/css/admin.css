@@ -1,0 +1,193 @@
+/* Technova Compare - Admin Styles */
+
+#module-technova_compare-configure .card {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+#module-technova_compare-configure .card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+#module-technova_compare-configure .card-header i {
+    font-size: 20px;
+    color: #007bff;
+}
+
+#module-technova_compare-configure .card-body {
+    padding: 20px;
+}
+
+#module-technova_compare-configure .alert {
+    margin-bottom: 15px;
+    padding: 12px 15px;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+#module-technova_compare-configure .alert-success {
+    background-color: #d4edda;
+    border-left-color: #28a745;
+    color: #155724;
+}
+
+#module-technova_compare-configure .alert-danger {
+    background-color: #f8d7da;
+    border-left-color: #dc3545;
+    color: #721c24;
+}
+
+#module-technova_compare-configure .form-horizontal {
+    background: white;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+#module-technova_compare-configure .form-group {
+    margin-bottom: 20px;
+}
+
+#module-technova_compare-configure .form-group label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+#module-technova_compare-configure .form-control {
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+#module-technova_compare-configure .form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+#module-technova_compare-configure .form-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#module-technova_compare-configure .form-check-input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin: 0;
+}
+
+#module-technova_compare-configure .form-check-label {
+    margin: 0;
+    cursor: pointer;
+    font-weight: normal;
+    color: #555;
+}
+
+#module-technova_compare-configure .btn {
+    padding: 10px 20px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#module-technova_compare-configure .btn-primary {
+    background-color: #007bff;
+    color: white;
+}
+
+#module-technova_compare-configure .btn-primary:hover {
+    background-color: #0056b3;
+    text-decoration: none;
+}
+
+#module-technova_compare-configure .btn-default {
+    background-color: #6c757d;
+    color: white;
+}
+
+#module-technova_compare-configure .btn-default:hover {
+    background-color: #5a6268;
+    text-decoration: none;
+}
+
+#module-technova_compare-configure .help-block {
+    font-size: 12px;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+#module-technova_compare-configure .form-section {
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-color: #f8f9fa;
+}
+
+#module-technova_compare-configure .form-section h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 16px;
+}
+
+/* Input Range Slider */
+#module-technova_compare-configure input[type="range"] {
+    width: 100%;
+    height: 5px;
+    border-radius: 3px;
+    background: #ddd;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+#module-technova_compare-configure input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #007bff;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#module-technova_compare-configure input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #007bff;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #module-technova_compare-configure .card-body {
+        padding: 15px;
+    }
+
+    #module-technova_compare-configure .form-group {
+        margin-bottom: 15px;
+    }
+
+    #module-technova_compare-configure .btn {
+        display: block;
+        width: 100%;
+    }
+}

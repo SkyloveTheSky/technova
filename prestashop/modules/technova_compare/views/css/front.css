@@ -1,0 +1,184 @@
+/* Technova Compare - Front-end Styles */
+
+.technova-compare-button-wrapper {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.technova-add-compare {
+    background-color: #007bff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.technova-add-compare:hover {
+    background-color: #0056b3;
+    text-decoration: none;
+    color: white;
+}
+
+.technova-add-compare.added {
+    background-color: #28a745;
+}
+
+.technova-add-compare.added:hover {
+    background-color: #218838;
+}
+
+.technova-add-compare i {
+    margin-right: 5px;
+}
+
+.technova-compare-button-wrapper .fa {
+    margin-right: 5px;
+}
+
+/* Floating Bar */
+.technova-floating-bar {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 300px;
+    background: white;
+    border-left: 3px solid #007bff;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    transform: translateY(-50%) translateX(320px);
+}
+
+.technova-floating-bar.active {
+    transform: translateY(-50%) translateX(0);
+}
+
+.floating-bar-content {
+    padding: 15px;
+    display: none;
+}
+
+.technova-floating-bar.active .floating-bar-content {
+    display: block;
+}
+
+.floating-bar-content h5 {
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.floating-bar-products {
+    max-height: 300px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.floating-bar-product-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.floating-bar-product-item:last-child {
+    border-bottom: none;
+}
+
+.floating-bar-product-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+.floating-bar-product-item .product-name {
+    flex: 1;
+    font-size: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.floating-bar-product-item .product-remove {
+    cursor: pointer;
+    color: #dc3545;
+    font-size: 16px;
+    margin-left: 5px;
+}
+
+.floating-bar-actions {
+    margin-bottom: 10px;
+}
+
+.floating-bar-actions .btn {
+    margin-bottom: 5px;
+    font-size: 12px;
+    padding: 8px 12px;
+}
+
+.floating-bar-counter {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.floating-bar-toggle {
+    position: absolute;
+    left: -35px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 35px;
+    height: 35px;
+    background: #007bff;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+.floating-bar-toggle:hover {
+    background: #0056b3;
+}
+
+.floating-bar-toggle i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .technova-floating-bar {
+        width: 250px;
+        transform: translateY(-50%) translateX(270px);
+    }
+
+    .technova-floating-bar.active {
+        transform: translateY(-50%) translateX(0);
+    }
+
+    .floating-bar-toggle {
+        left: -30px;
+        width: 30px;
+        height: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .technova-floating-bar {
+        display: none;
+    }
+}
