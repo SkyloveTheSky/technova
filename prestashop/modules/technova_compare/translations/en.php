@@ -1,0 +1,47 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'Modules.Technovacompare.Admin' => [
+        'Technova Product Compare' => 'Technova Product Compare',
+        'Allows customers to compare products side by side.' => 'Allows customers to compare products side by side.',
+        'Product Comparison Configuration' => 'Product Comparison Configuration',
+        'Settings' => 'Settings',
+        'Maximum Products Allowed' => 'Maximum Products Allowed',
+        'Number of products that can be compared (2-10)' => 'Number of products that can be compared (2-10)',
+        'Restrict to Same Category' => 'Restrict to Same Category',
+        'Enabled' => 'Enabled',
+        'Disabled' => 'Disabled',
+        'Save' => 'Save',
+        'Save Configuration' => 'Save Configuration',
+        'Settings updated successfully' => 'Settings updated successfully',
+        'Maximum products must be between 2 and 10' => 'Maximum products must be between 2 and 10',
+        'Minimum allowed: 2 products' => 'Minimum allowed: 2 products',
+        'Maximum allowed: 10 products' => 'Maximum allowed: 10 products',
+    ],
+    'Modules.Technovacompare.Front' => [
+        'Add to Compare' => 'Add to Compare',
+        'Remove from Compare' => 'Remove from Compare',
+        'Compare Products' => 'Compare Products',
+        'Comparison List' => 'Comparison List',
+        'Floating Bar' => 'Floating Bar',
+        'No products in comparison' => 'No products in comparison',
+        'Error loading products for comparison' => 'Error loading products for comparison',
+        'Product added to comparison' => 'Product added to comparison',
+        'Product removed from comparison' => 'Product removed from comparison',
+        'Comparison list cleared' => 'Comparison list cleared',
+        'Invalid action' => 'Invalid action',
+        'Invalid token' => 'Invalid token',
+        'An error occurred' => 'An error occurred',
+        'View Comparison' => 'View Comparison',
+        'Clear All' => 'Clear All',
+        'Features' => 'Features',
+        'Price' => 'Price',
+        'Product' => 'Product',
+        'Maximum products limit reached' => 'Maximum products limit reached',
+        'Product not found or inactive' => 'Product not found or inactive',
+        'Product already in comparison' => 'Product already in comparison',
+        'Product category differs from comparison list' => 'Product category differs from comparison list',
+    ],
+];

@@ -1,0 +1,47 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'Modules.Technovacompare.Admin' => [
+        'Technova Product Compare' => 'Comparateur de Produits Technova',
+        'Allows customers to compare products side by side.' => 'Permet aux clients de comparer les produits côte à côte.',
+        'Product Comparison Configuration' => 'Configuration du Comparateur de Produits',
+        'Settings' => 'Paramètres',
+        'Maximum Products Allowed' => 'Nombre Maximum de Produits',
+        'Number of products that can be compared (2-10)' => 'Nombre de produits pouvant être comparés (2-10)',
+        'Restrict to Same Category' => 'Restreindre à la Même Catégorie',
+        'Enabled' => 'Activé',
+        'Disabled' => 'Désactivé',
+        'Save' => 'Enregistrer',
+        'Save Configuration' => 'Enregistrer la Configuration',
+        'Settings updated successfully' => 'Paramètres mis à jour avec succès',
+        'Maximum products must be between 2 and 10' => 'Le nombre maximum de produits doit être entre 2 et 10',
+        'Minimum allowed: 2 products' => 'Minimum autorisé : 2 produits',
+        'Maximum allowed: 10 products' => 'Maximum autorisé : 10 produits',
+    ],
+    'Modules.Technovacompare.Front' => [
+        'Add to Compare' => 'Ajouter à la Comparaison',
+        'Remove from Compare' => 'Supprimer de la Comparaison',
+        'Compare Products' => 'Comparer les Produits',
+        'Comparison List' => 'Liste de Comparaison',
+        'Floating Bar' => 'Barre Flottante',
+        'No products in comparison' => 'Aucun produit dans la comparaison',
+        'Error loading products for comparison' => 'Erreur lors du chargement des produits pour la comparaison',
+        'Product added to comparison' => 'Produit ajouté à la comparaison',
+        'Product removed from comparison' => 'Produit supprimé de la comparaison',
+        'Comparison list cleared' => 'Liste de comparaison effacée',
+        'Invalid action' => 'Action invalide',
+        'Invalid token' => 'Jeton invalide',
+        'An error occurred' => 'Une erreur est survenue',
+        'View Comparison' => 'Voir la Comparaison',
+        'Clear All' => 'Effacer Tout',
+        'Features' => 'Caractéristiques',
+        'Price' => 'Prix',
+        'Product' => 'Produit',
+        'Maximum products limit reached' => 'Limite maximale de produits atteinte',
+        'Product not found or inactive' => 'Produit non trouvé ou inactif',
+        'Product already in comparison' => 'Produit déjà dans la comparaison',
+        'Product category differs from comparison list' => 'La catégorie du produit diffère de la liste de comparaison',
+    ],
+];

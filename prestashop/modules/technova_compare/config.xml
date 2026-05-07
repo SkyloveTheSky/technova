@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module>
+  <name>technova_compare</name>
+  <displayName><![CDATA[Technova Product Compare]]></displayName>
+  <version>1.0.0</version>
+  <author><![CDATA[Technova]]></author>
+  <tab>front_office_features</tab>
+  <description><![CDATA[Allows customers to compare products side by side.]]></description>
+  <is_configurable>1</is_configurable>
+  <need_instance>0</need_instance>
+</module>
+

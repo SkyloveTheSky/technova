@@ -1,0 +1,225 @@
+/* Technova Compare - Comparison Page Styles */
+
+.technova-compare-container {
+    padding: 20px 0;
+}
+
+.technova-compare-wrapper {
+    margin-top: 20px;
+}
+
+.technova-compare-table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.technova-compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0;
+}
+
+.technova-compare-table thead {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.technova-compare-table thead th {
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #333;
+    vertical-align: middle;
+}
+
+.technova-compare-table tbody tr {
+    border-bottom: 1px solid #dee2e6;
+}
+
+.technova-compare-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.technova-compare-table tbody td {
+    padding: 15px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.technova-compare-table .product-column {
+    width: 200px;
+    background-color: #f8f9fa;
+}
+
+.product-info {
+    text-align: center;
+}
+
+.product-image {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.product-image:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.product-info h4 {
+    font-size: 14px;
+    margin: 10px 0;
+    color: #333;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #28a745;
+    margin: 5px 0;
+}
+
+.product-info .btn {
+    margin-top: 5px;
+    margin-right: 5px;
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+.feature-name {
+    background-color: #e9ecef;
+    font-weight: 600;
+    text-align: left;
+}
+
+.feature-row {
+    transition: background-color 0.2s ease;
+}
+
+.feature-row.has-differences {
+    background-color: #fffbea;
+}
+
+.feature-value {
+    color: #555;
+    font-size: 14px;
+}
+
+.feature-value.highlight {
+    background-color: #fff3cd;
+    font-weight: 500;
+}
+
+.technova-compare-actions {
+    margin-top: 20px;
+    padding: 15px 0;
+    border-top: 1px solid #dee2e6;
+}
+
+.technova-compare-actions .btn {
+    margin-right: 10px;
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+.technova-remove-compare {
+    background-color: #dc3545;
+    border: none;
+    color: white;
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.technova-remove-compare:hover {
+    background-color: #c82333;
+    text-decoration: none;
+    color: white;
+}
+
+.technova-clear-all {
+    background-color: #ffc107;
+    border: none;
+    color: #333;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.technova-clear-all:hover {
+    background-color: #e0a800;
+    text-decoration: none;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .technova-compare-table {
+        font-size: 12px;
+    }
+
+    .technova-compare-table thead th {
+        padding: 10px 5px;
+    }
+
+    .technova-compare-table tbody td {
+        padding: 10px 5px;
+    }
+
+    .product-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .product-info h4 {
+        font-size: 12px;
+    }
+
+    .product-price {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .technova-compare-table thead th,
+    .technova-compare-table tbody td {
+        padding: 8px 2px;
+        font-size: 11px;
+    }
+
+    .product-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .product-info .btn {
+        font-size: 10px;
+        padding: 3px 6px;
+    }
+}
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-color: #bee5eb;
+    color: #0c5460;
+}
+
+.alert-info .btn {
+    margin-top: 10px;
+}
+
+.text-muted {
+    color: #6c757d !important;
+}
