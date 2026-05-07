@@ -50,8 +50,7 @@
 }
 
 .gateway--blur-background {
-  -webkit-backdrop-filter: blur(5px);
-          backdrop-filter: blur(5px);
+  backdrop-filter: blur(5px);
 }
 
 .content-div {
@@ -96,6 +95,9 @@
   border: 1px solid #b3c7cd;
   border-radius: 0.25rem;
   padding: 1rem;
+}
+.radio-button-link.nav-link {
+  display: flex;
 }
 .radio-button-link:hover {
   background-color: #f4f9fb;
@@ -508,10 +510,10 @@
   pointer-events: none;
   color: #b3c7cd;
 }
-.color-input:not(:disabled).is-invalid .color-input__hex {
+.color-input:not(:disabled).is-invalid .color-input__hex:hover, .color-input:not(:disabled).is-invalid .color-input__hex:active, .color-input:not(:disabled).is-invalid .color-input__hex:focus, .color-input:not(:disabled).is-invalid .color-input__hex:focus-visible {
   border-color: #f54c3e;
 }
-.color-input:not(:disabled).is-invalid .color-input__hex:hover, .color-input:not(:disabled).is-invalid .color-input__hex:active, .color-input:not(:disabled).is-invalid .color-input__hex:focus, .color-input:not(:disabled).is-invalid .color-input__hex:focus-visible {
+.color-input:not(:disabled).is-invalid .color-input__hex {
   border-color: #f54c3e;
 }
 .color-input:not(:disabled).is-invalid .color-input__error > .error__message {

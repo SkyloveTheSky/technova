@@ -37,6 +37,9 @@
   border-radius: 0.25rem;
   padding: 1rem;
 }
+.radio-button-link.nav-link {
+  display: flex;
+}
 .radio-button-link:hover {
   background-color: #f4f9fb;
 }

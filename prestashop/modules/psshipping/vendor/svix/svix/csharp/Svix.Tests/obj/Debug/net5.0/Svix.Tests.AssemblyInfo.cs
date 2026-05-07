@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Svix.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a188c654f6723119310fd6177d19583cb127781b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac4441b120986730f07ad9055ef02a91f6bbcc16")]
 [assembly: System.Reflection.AssemblyProductAttribute("Svix.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Svix.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

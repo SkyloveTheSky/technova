@@ -1,0 +1,27 @@
+{
+  "name": "simpler/prestashop-checkout",
+  "description": "The Simpler Checkout button lets your customers complete their purchases in seconds, in any device or browser and without a password.",
+  "type": "prestashop-module",
+  "autoload": {
+    "psr-4": {
+      "Simpler\\Checkout\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Simpler\\Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "preferred-install": "dist",
+    "prepend-autoloader": false
+  },
+  "require-dev": {
+    "php": ">=7.2.5",
+    "mockery/mockery": "*",
+    "friendsofphp/php-cs-fixer": "^3.2",
+    "phpunit/phpunit": "^7|^8",
+    "phpstan/phpstan": "^1.4",
+    "prestashop/php-dev-tools": "^5.0"
+  }
+}
