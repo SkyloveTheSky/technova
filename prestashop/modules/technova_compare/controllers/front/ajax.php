@@ -6,11 +6,20 @@ if (!defined('_PS_VERSION_')) {
     exit;
 }
 
+// Load model classes (not auto-loaded when controller is called directly)
+require_once dirname(__FILE__) . '/../../models/CompareProduct.php';
+require_once dirname(__FILE__) . '/../../models/CompareCookieManager.php';
+require_once dirname(__FILE__) . '/../../models/CompareSessionManager.php';
+require_once dirname(__FILE__) . '/../../models/CompareFeatureBuilder.php';
+require_once dirname(__FILE__) . '/../../models/CompareValidator.php';
+require_once dirname(__FILE__) . '/../../models/CompareLogger.php';
+require_once dirname(__FILE__) . '/../../src/Repository/CompareRepository.php';
+
 /**
  * AJAX controller for Technova Compare.
  * URL: /module/technova_compare/ajax
  */
-class Technova_compareAjaxModuleFrontController extends ModuleFrontController
+class technova_compareAjaxModuleFrontController extends ModuleFrontController
 {
     public $ajax = true;
     public $ssl  = true;
@@ -266,17 +275,37 @@ class Technova_compareAjaxModuleFrontController extends ModuleFrontController
         $max    = (int) (Configuration::get('TECHNOVA_COMPARE_MAX_PRODUCTS') ?: 4);
         $ids    = array_slice($ids, 0, max(0, $max));
         $idLang = (int) $this->context->language->id;
-        $products = [];
+        $products   = [];
+        $loadedIds  = [];
 
         foreach ($ids as $idProduct) {
             try {
-                $products[] = (new CompareProduct((int) $idProduct, $idLang))->toArray();
+                $products[]  = (new CompareProduct((int) $idProduct, $idLang))->toArray();
+                $loadedIds[] = (int) $idProduct;
             } catch (Throwable $e) {
                 $this->logger->warn('product_load_failed', [
                     'id_product' => $idProduct,
                     'message'    => $e->getMessage(),
                 ]);
             }
+        }
+
+        // Attach features to each product for modal rendering
+        if (!empty($loadedIds)) {
+            $featureBuilder = new CompareFeatureBuilder();
+            $allFeatures    = $featureBuilder->getProductsFeatures($loadedIds);
+
+            foreach ($products as &$product) {
+                $pid      = (int) $product['id_product'];
+                $features = $allFeatures[$pid] ?? [];
+                // Flatten to name => value string for easy JS consumption
+                $flat = [];
+                foreach ($features as $fData) {
+                    $flat[$fData['name']] = implode(', ', $fData['values'] ?? []);
+                }
+                $product['features'] = $flat;
+            }
+            unset($product);
         }
 
         return ['success' => true, 'products' => $products, 'count' => count($products)];

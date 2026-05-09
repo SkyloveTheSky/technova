@@ -1,3 +1,7 @@
+{extends file='page.tpl'}
+
+{block name='page_content'}
+
 <div class="technova-compare-container">
     <div class="row">
         <div class="col-md-12">
@@ -66,3 +70,5 @@
         </div>
     {/if}
 </div>
+
+{/block}

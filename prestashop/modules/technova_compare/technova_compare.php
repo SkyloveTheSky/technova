@@ -10,17 +10,25 @@ if (!defined('_PS_VERSION_')) {
  * Technova Compare - Product comparison module for PrestaShop 8.x.
  */
 
-// Load module dependencies
-require_once dirname(__FILE__) . '/models/CompareProduct.php';
-require_once dirname(__FILE__) . '/models/CompareCookieManager.php';
-require_once dirname(__FILE__) . '/models/CompareSessionManager.php';
-require_once dirname(__FILE__) . '/models/CompareFeatureBuilder.php';
-require_once dirname(__FILE__) . '/models/CompareValidator.php';
-require_once dirname(__FILE__) . '/models/CompareLogger.php';
-require_once dirname(__FILE__) . '/src/Repository/CompareRepository.php';
-require_once dirname(__FILE__) . '/src/Form/CompareConfigurationType.php';
+// Load module dependencies — guarded so upload/metadata scan never fails
+$_tcFiles = [
+    dirname(__FILE__) . '/models/CompareProduct.php',
+    dirname(__FILE__) . '/models/CompareCookieManager.php',
+    dirname(__FILE__) . '/models/CompareSessionManager.php',
+    dirname(__FILE__) . '/models/CompareFeatureBuilder.php',
+    dirname(__FILE__) . '/models/CompareValidator.php',
+    dirname(__FILE__) . '/models/CompareLogger.php',
+    dirname(__FILE__) . '/src/Repository/CompareRepository.php',
+    dirname(__FILE__) . '/src/Form/CompareConfigurationType.php',
+];
+foreach ($_tcFiles as $_tcFile) {
+    if (file_exists($_tcFile)) {
+        require_once $_tcFile;
+    }
+}
+unset($_tcFiles, $_tcFile);
 
-class Technova_Compare extends Module
+class Technova_compare extends Module
 {
     /**
      * Module constructor.
@@ -30,7 +38,7 @@ class Technova_Compare extends Module
         $this->name = 'technova_compare';
         $this->tab = 'front_office_features';
         $this->version = '1.0.0';
-        $this->author = 'Ton Nom';
+        $this->author = 'Skylove The Sky';
         $this->need_instance = 0;
         $this->bootstrap = true;
 
@@ -175,32 +183,7 @@ class Technova_Compare extends Module
             ]
         );
 
-        // Comparison page enhancements (only when needed)
-        if ($this->context->controller instanceof ModuleFrontController
-            && $this->context->controller->module
-            && $this->context->controller->module->name === $this->name
-            && $this->context->controller->php_self === 'compare'
-        ) {
-            $this->context->controller->registerStylesheet(
-                'technova-compare-compare-style',
-                'modules/' . $this->name . '/views/css/compare.css',
-                [
-                    'media' => 'all',
-                    'priority' => 151,
-                ]
-            );
-            $this->context->controller->registerJavascript(
-                'technova-compare-compare-script',
-                'modules/' . $this->name . '/views/js/compare.js',
-                [
-                    'position' => 'bottom',
-                    'priority' => 151,
-                ]
-            );
-        }
-
         $ajaxUrl = $this->context->link->getModuleLink($this->name, 'ajax', [], true);
-        $compareUrl = $this->context->link->getModuleLink($this->name, 'compare', [], true);
 
         // Generate a stable token that survives PS 8.2 session regeneration.
         // The session token (Tools::getToken) can change between page load and
@@ -211,7 +194,6 @@ class Technova_Compare extends Module
         Media::addJsDef([
             'technovaCompareConfig' => [
                 'ajaxUrl'      => $ajaxUrl,
-                'compareUrl'   => $compareUrl,
                 'token'        => $stableToken,
                 'maxProducts'  => (int) (Configuration::get('TECHNOVA_COMPARE_MAX_PRODUCTS') ?: 4),
             ],

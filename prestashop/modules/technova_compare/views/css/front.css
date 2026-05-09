@@ -1,55 +1,55 @@
 /* Technova Compare - Front-end Styles */
 
+/* =============================================
+   ADD TO COMPARE BUTTON (SVG icon only)
+   ============================================= */
+
 .technova-compare-button-wrapper {
     display: inline-block;
-    margin-top: 10px;
 }
 
 .technova-add-compare {
-    background-color: #007bff;
+    background: transparent;
     border: none;
-    border-radius: 4px;
-    padding: 10px 15px;
+    padding: 0;
     cursor: pointer;
-    transition: background-color 0.3s ease;
-    font-size: 14px;
-    font-weight: 500;
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease;
 }
 
 .technova-add-compare:hover {
-    background-color: #0056b3;
-    text-decoration: none;
-    color: white;
+    opacity: 0.7;
+}
+
+.technova-add-compare img {
+    width: 20px;
+    height: 20px;
+    display: block;
 }
 
 .technova-add-compare.added {
-    background-color: #28a745;
+    opacity: 0.4;
+    pointer-events: none;
 }
 
-.technova-add-compare.added:hover {
-    background-color: #218838;
-}
+/* =============================================
+   FLOATING BAR
+   ============================================= */
 
-.technova-add-compare i {
-    margin-right: 5px;
-}
-
-.technova-compare-button-wrapper .fa {
-    margin-right: 5px;
-}
-
-/* Floating Bar */
 .technova-floating-bar {
     position: fixed;
-    right: 0;
+    right: 20px;
     top: 50%;
-    transform: translateY(-50%);
     width: 300px;
     background: white;
     border-left: 3px solid #007bff;
     box-shadow: -2px 0 10px rgba(0, 0, 0, 0.15);
     z-index: 1000;
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease;
     transform: translateY(-50%) translateX(320px);
 }
 
@@ -111,6 +111,9 @@
     color: #dc3545;
     font-size: 16px;
     margin-left: 5px;
+    background: none;
+    border: none;
+    padding: 0;
 }
 
 .floating-bar-actions {
@@ -121,6 +124,8 @@
     margin-bottom: 5px;
     font-size: 12px;
     padding: 8px 12px;
+    width: 100%;
+    display: block;
 }
 
 .floating-bar-counter {
@@ -145,18 +150,36 @@
     color: white;
     font-size: 18px;
     transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .floating-bar-toggle:hover {
     background: #0056b3;
 }
 
-.floating-bar-toggle i {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Select Mode Button */
+#technova-select-mode {
+    display: block;
     width: 100%;
-    height: 100%;
+    margin-bottom: 5px;
+    font-size: 12px;
+    padding: 8px 12px;
+    background-color: #6c757d;
+    border: none;
+    color: white;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#technova-select-mode:hover {
+    background-color: #545b62;
+}
+
+#technova-select-mode.active {
+    background-color: #343a40;
 }
 
 /* Responsive */
@@ -181,4 +204,192 @@
     .technova-floating-bar {
         display: none;
     }
+}
+
+/* =============================================
+   COMPARE MODAL
+   ============================================= */
+
+.technova-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 99998;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.technova-modal {
+    background: #fff;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 95vw;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    overflow: hidden;
+}
+
+.technova-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    border-bottom: 2px solid #007bff;
+    background: #f8f9fa;
+    flex-shrink: 0;
+}
+
+.technova-modal-header h4 {
+    margin: 0;
+    font-weight: 700;
+    color: #333;
+    font-size: 18px;
+}
+
+.technova-modal-close {
+    background: none;
+    border: none;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    color: #666;
+    padding: 0 4px;
+    transition: color 0.2s;
+}
+
+.technova-modal-close:hover { color: #dc3545; }
+
+.technova-modal-body {
+    overflow-y: auto;
+    padding: 20px 24px;
+    flex: 1;
+}
+
+.technova-modal-loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 16px;
+}
+
+.technova-modal-loading i { margin-right: 8px; }
+
+.technova-modal-table-wrapper {
+    overflow-x: auto;
+}
+
+.technova-compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 400px;
+}
+
+.technova-compare-table th,
+.technova-compare-table td {
+    padding: 12px 14px;
+    border: 1px solid #e0e0e0;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+.technova-compare-table .feature-col {
+    width: 160px;
+    min-width: 120px;
+    background: #f8f9fa;
+}
+
+.technova-compare-table .product-col {
+    text-align: center;
+    min-width: 180px;
+    background: #fff;
+}
+
+.technova-compare-table .product-col img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 8px;
+    border-radius: 4px;
+}
+
+.technova-compare-table .product-col .product-name {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 6px;
+    text-decoration: none;
+}
+
+.technova-compare-table .product-col .product-name:hover { color: #007bff; }
+
+.technova-compare-table .product-col .price {
+    display: block;
+    font-weight: 700;
+    color: #007bff;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.technova-compare-table .feature-name {
+    font-weight: 600;
+    background: #f8f9fa;
+    color: #555;
+}
+
+.technova-compare-table .feature-value {
+    text-align: center;
+    color: #333;
+}
+
+.technova-compare-table tr.is-different .feature-name { background: #fff3cd; }
+.technova-compare-table tr.is-different .feature-value.highlight {
+    background: #fff3cd;
+    font-weight: 600;
+}
+
+.diff-badge {
+    display: inline-block;
+    background: #ffc107;
+    color: #333;
+    font-size: 10px;
+    padding: 1px 5px;
+    border-radius: 3px;
+    margin-left: 4px;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.technova-modal-remove {
+    font-size: 11px;
+    padding: 3px 8px;
+    margin-top: 6px;
+}
+
+.technova-modal-actions {
+    padding: 12px 0 4px;
+    border-top: 1px solid #eee;
+    margin-top: 12px;
+    text-align: right;
+}
+
+@media (max-width: 576px) {
+    .technova-modal { max-height: 100vh; border-radius: 0; }
+    .technova-compare-table .product-col { min-width: 140px; }
+    .technova-compare-table .product-col img { width: 70px; height: 70px; }
+}
+
+/* Hide add-to-compare button by default — shown only in select mode */
+.technova-add-compare {
+    display: none;
+}
+
+/* Show when select mode is active */
+body.select-mode .technova-add-compare {
+    display: inline-flex;
 }
